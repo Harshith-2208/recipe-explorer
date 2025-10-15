@@ -35,8 +35,9 @@ header input {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 20px;
-  padding: 30px;
+  padding: 50px;
   flex-grow: 1;
+  align-items: start;
 }
 
 .recipe-card {
