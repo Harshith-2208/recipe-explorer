@@ -42,6 +42,13 @@ const searchInput = document.getElementById("searchInput");
 
 function displayRecipes(list) {
   container.innerHTML = "";
+  if (list.length === 0) {
+    const message = document.createElement("p");
+    message.textContent = "No recipes found";
+    message.classList.add("no-recipes-message");
+    container.appendChild(message);
+    return;
+  }
   list.forEach((recipe) => {
     const card = document.createElement("div");
     card.classList.add("recipe-card");
