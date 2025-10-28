@@ -44,14 +44,8 @@ function displayRecipes(list) {
   container.innerHTML = "";
   if (list.length === 0) {
     const message = document.createElement("p");
-    message.textContent = "No recipes found ";
-    message.style.textAlign = "center";
-    message.style.fontSize = "2rem";
-    message.style.fontWeight = "bold";     
-    message.style.color = "#000000";      
-    message.style.marginTop = "20px";
-    message.style.marginTop = "20px";
-
+    message.textContent = "No recipes found";
+    message.classList.add("no-recipes-message");
     container.appendChild(message);
     return;
   }
